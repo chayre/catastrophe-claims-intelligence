@@ -1,0 +1,22 @@
+# Downloaded and generated data
+data/raw/**
+data/interim/**
+data/processed/**
+data/warehouse/**
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!data/warehouse/.gitkeep
+
+# Generated reports and caches
+reports/generated/**
+!reports/generated/.gitkeep
+visualizations/*-preview.html
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.venv/
+.env
+
+
